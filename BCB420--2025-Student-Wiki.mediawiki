@@ -23,6 +23,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Yuxi Zhu
 | https://github.com/bcb420-2025/Yuxi_Zhu/wiki
 | https://github.com/bcb420-2025/Yuxi_Zhu
+|-
+| Annabella Bregazzi
+| https://github.com/bcb420-2025/Annabella_Bregazzi/wiki
+| https://github.com/bcb420-2025/Annabella_Bregazzi
 |-}
 
 
