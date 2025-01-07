@@ -27,6 +27,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Annabella Bregazzi
 | https://github.com/bcb420-2025/Annabella_Bregazzi/wiki
 | https://github.com/bcb420-2025/Annabella_Bregazzi
+|-
+| Katarina Vucic
+| https://github.com/bcb420-2025/Katarina_Vucic/wiki
+| https://github.com/bcb420-2025/Katarina_Vucic
 |-}
 
 
