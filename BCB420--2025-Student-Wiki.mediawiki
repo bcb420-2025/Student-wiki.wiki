@@ -19,6 +19,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Izumi Ando
 | https://github.com/bcb420-2025/Izumi_Ando/wiki
 | https://github.com/bcb420-2025/Izumi_Ando
+|-
+| Yuxi Zhu
+| https://github.com/bcb420-2025/Yuxi_Zhu/wiki
+| https://github.com/bcb420-2025/Yuxi_Zhu
 |-}
 
 
