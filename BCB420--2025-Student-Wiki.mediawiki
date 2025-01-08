@@ -31,6 +31,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Katarina Vucic
 | https://github.com/bcb420-2025/Katarina_Vucic/wiki
 | https://github.com/bcb420-2025/Katarina_Vucic
+|-
+| Jade Juba
+| https://github.com/bcb420-2025/Jade_Juba/wiki
+| https://github.com/bcb420-2025/Jade_Juba
 |-}
 
 
