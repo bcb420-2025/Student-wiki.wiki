@@ -35,6 +35,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jade Juba
 | https://github.com/bcb420-2025/Jade_Juba/wiki
 | https://github.com/bcb420-2025/Jade_Juba
+|-
+| Keren Zhang
+| https://github.com/bcb420-2025/Keren_Zhang/wiki
+| https://github.com/bcb420-2025/Keren_Zhang
+|-
 |-}
 
 
