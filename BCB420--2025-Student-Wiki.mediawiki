@@ -40,6 +40,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2025/Keren_Zhang/wiki
 | https://github.com/bcb420-2025/Keren_Zhang
 |-
+| Tony Xie
+| https://github.com/bcb420-2025/Tony_Xie/wiki
+| https://github.com/bcb420-2025/Tony_Xie
+|-
 |-}
 
 
