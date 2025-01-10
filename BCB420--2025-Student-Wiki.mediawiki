@@ -49,6 +49,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2025/Andrew_Wong/wiki
 | https://github.com/bcb420-2025/Andrew_Wong
 |-
+| Clare Gillis
+| https://github.com/bcb420-2025/Clare_Gillis/wiki
+| https://github.com/bcb420-2025/Clare_Gillis
+|-
 |-}
 
 
