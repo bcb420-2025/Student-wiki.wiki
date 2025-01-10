@@ -64,6 +64,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Shivam Bhatt
 | https://github.com/bcb420-2025/Shivam_Bhatt/wiki
 | https://github.com/bcb420-2025/Shivam_Bhatt
+|-
+| Mary Lopez
+| https://github.com/bcb420-2025/Mary_Lopez/wiki
+| https://github.com/bcb420-2025/Mary_Lopez
 |-}
 
 
