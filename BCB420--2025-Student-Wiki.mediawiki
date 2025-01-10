@@ -53,6 +53,9 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2025/Clare_Gillis/wiki
 | https://github.com/bcb420-2025/Clare_Gillis
 |-
+| Chloe Calica
+| https://github.com/bcb420-2025/Chloe_Calica/wiki
+| https://github.com/bcb420-2025/Chloe_Calica
 |-}
 
 
