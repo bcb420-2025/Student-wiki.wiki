@@ -80,6 +80,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Josephine Elder
 | https://github.com/bcb420-2025/Josephine_Elder/wiki
 | https://github.com/bcb420-2025/Josephine_Elder
+|-
+| Jahin Kabir
+| https://github.com/bcb420-2025/Jahin_Kabir/wiki
+| https://github.com/bcb420-2025/Jahin_Kabir
 |-}
 
 
