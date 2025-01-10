@@ -76,6 +76,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Yue Chen
 | https://github.com/bcb420-2025/Yue_Chen/wiki
 | https://github.com/bcb420-2025/Yue_Chen
+|-
+| Josephine Elder
+| https://github.com/bcb420-2025/Josephine_Elder/wiki
+| https://github.com/bcb420-2025/Josephine_Elder
 |-}
 
 
