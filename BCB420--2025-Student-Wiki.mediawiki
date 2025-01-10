@@ -68,6 +68,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Mary Lopez
 | https://github.com/bcb420-2025/Mary_Lopez/wiki
 | https://github.com/bcb420-2025/Mary_Lopez
+|-
+| Wei Jin Luo
+| https://github.com/bcb420-2025/WeiJin_Luo/wiki
+| https://github.com/bcb420-2025/WeiJin_Luo
 |-}
 
 
