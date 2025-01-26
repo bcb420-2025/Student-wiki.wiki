@@ -109,7 +109,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Annabella Bregazzi
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268662 GSE268662]
 | RNAseq of breast normal tissue and breast cancer tissue
-| 
+| Is there counts data from RNASeq in this record? how many controls vs. disease cases are there?
 | [https://www.cell.com/iscience/fulltext/S2589-0042(24)01907-2?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS2589004224019072%3Fshowall%3Dtrue Full Report]
 |-
 | Wei Jin Luo
