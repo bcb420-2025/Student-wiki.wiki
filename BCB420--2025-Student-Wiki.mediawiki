@@ -94,37 +94,42 @@ This repository wiki will be the main location for wiki updates by students in t
 == Assignment #1 - Sign up page ==
 
 {|
-!width="25%"| Student Name
-!width="25%"| GEO ID and link
-!width="25%"| Dataset Name
+!width="22%"| Student Name
+!width="22%"| GEO ID and link
+!width="21%"| Dataset Name
 !width="12%"| Notes from RI 
-!width="13%"| Link to Report 
+!width="13%"| Link to Report
+!width-"5%"|  
 |-
 | Example Student
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE240829 GSE240829]
 | RNAseq of primary and recurrent ovarian cancer tumors with and without BRCA1/2 mutations
 |
 |
+|
 |-
 | Annabella Bregazzi
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE176078 GSE176078]
 | Single-cell RNA-Seq on 26 primary tumours from three major clinical subtypes of breast cancer, including 11 ER+, 5 HER2+ and 10 TNBC, in addition to bulk RNA-Seq on a total of 24 of these matched samples.
-| Thank you for the comment. I didn't realize they publicly sourced data for their gene expression analysis. This appears to be the study they sourced from now--raw counts are present and 26 tumours from 3 different subtypes of breast cancers. ✓ Looks good.
+| Thank you for the comment. I didn't realize they publicly sourced data for their gene expression analysis. This appears to be the study they sourced from now--raw counts are present and 26 tumours from 3 different subtypes of breast cancers. 
 | [https://pmc.ncbi.nlm.nih.gov/articles/PMC9044823/ Full Report]
+| ✓ Looks good.
 |-
 | Wei Jin Luo
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE195585 GSE195585]
 | Supplementation of specific collagen peptides following high-load resistance exercise upregulates gene expression in pathways involved in skeletal muscle signal transduction
 | ✓ Looks good (there is a lot of data here.  You don't need to analyze the whole time series.  you can choose one comparison)
 | [https://pmc.ncbi.nlm.nih.gov/articles/PMC9037237/ Full Report]
+| ✓ Looks good 
 |-
 | Chloe Nichole Calica
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE194294 GSE194294]
 | RNA-seq on two cell lines (HUVEC and HEK-293) exposed to Borrelia burgdorferi strain B31. Total of 12 samples (one control, one condition for each cell line with three replicates each).
 <br> <br>
 Article title: Changes in the Transcriptome and Long Non-Coding RNAs but Not the Methylome Occur in Human Cells Exposed to Borrelia burgdorferi
-| I'm not sure if we can do cell lines or is human samples preferred?
+| I'm not sure if we can do cell lines or is human samples preferred?  - As long as the cell lines are human it is fine.  This dataset looks good.
 | [https://pmc.ncbi.nlm.nih.gov/articles/PMC11353914/ Full Report]
+| ✓ Looks good 
 |-}
 
 
