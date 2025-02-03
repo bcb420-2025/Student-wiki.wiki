@@ -139,6 +139,15 @@ Modeling lung adenocarcinoma metastases using patient-derived organoids
 |
 |[https://pubmed.ncbi.nlm.nih.gov/39413736/ Full Report]
 |
+|-
+| Yuxi Zhu
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226448 GSE226448]
+| RNAseq on human healthy monocytes-derived macrophages treated with or without human PDAC CAFs and Folfirinox with a total of 4 different conditions. 12 samples are collected with 3 replicates for each conditions.
+<br> <br>
+Article title: Macrophages reprogramming driven by cancer-associated fibroblasts under FOLFIRINOX treatment correlates with shorter survival in pancreatic cancer.
+|
+|[https://pmc.ncbi.nlm.nih.gov/articles/PMC10759487/ Full Report]
+|
 |-}
 
 
