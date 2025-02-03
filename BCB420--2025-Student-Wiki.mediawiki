@@ -118,7 +118,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Wei Jin Luo
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE195585 GSE195585]
 | Supplementation of specific collagen peptides following high-load resistance exercise upregulates gene expression in pathways involved in skeletal muscle signal transduction
-| ✓ Looks good (there is a lot of data here.  You don't need to analyze the whole time series.  you can choose one comparison)
+| there is a lot of data here.  You don't need to analyze the whole time series.  you can choose one comparison
 | [https://pmc.ncbi.nlm.nih.gov/articles/PMC9037237/ Full Report]
 | ✓ Looks good 
 |-
@@ -136,9 +136,9 @@ Article title: Changes in the Transcriptome and Long Non-Coding RNAs but Not the
 |RNA-seq on patient-derived organoids (PDOs), human tumor samples, and metastasis-derived organoids (MDOs) in a lung adenocarcinoma (LUAD) metastasis model. Total of 26 samples. 
 <br> <br>
 Modeling lung adenocarcinoma metastases using patient-derived organoids
-| ✓ Looks good - There are a lot of different conditions and sample origins in this data.  There is no requirement to do all the comparisons. Make sure the one that you choose has at least 3 samples for each condition.
+|  There are a lot of different conditions and sample origins in this data.  There is no requirement to do all the comparisons. Make sure the one that you choose has at least 3 samples for each condition.
 |[https://pubmed.ncbi.nlm.nih.gov/39413736/ Full Report]
-|
+| ✓ Looks good 
 |-
 | Yuxi Zhu
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226448 GSE226448]
