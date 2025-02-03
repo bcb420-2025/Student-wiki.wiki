@@ -130,6 +130,15 @@ Article title: Changes in the Transcriptome and Long Non-Coding RNAs but Not the
 | I'm not sure if we can do cell lines or is human samples preferred?  - As long as the cell lines are human it is fine.  This dataset looks good.
 | [https://pmc.ncbi.nlm.nih.gov/articles/PMC11353914/ Full Report]
 | ✓ Looks good 
+|-
+|Keren Zhang
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276387 GSE276387]
+|RNA-seq on patient-derived organoids (PDOs), human tumor samples, and metastasis-derived organoids (MDOs) in a lung adenocarcinoma (LUAD) metastasis model. Total of 26 samples. 
+<br> <br>
+Modeling lung adenocarcinoma metastases using patient-derived organoids
+|
+|[https://pubmed.ncbi.nlm.nih.gov/39413736/ Full Report]
+|
 |-}
 
 
