@@ -136,7 +136,7 @@ Article title: Changes in the Transcriptome and Long Non-Coding RNAs but Not the
 |RNA-seq on patient-derived organoids (PDOs), human tumor samples, and metastasis-derived organoids (MDOs) in a lung adenocarcinoma (LUAD) metastasis model. Total of 26 samples. 
 <br> <br>
 Modeling lung adenocarcinoma metastases using patient-derived organoids
-|
+| ✓ Looks good - There are a lot of different conditions and sample origins in this data.  There is no requirement to do all the comparisons. Make sure the one that you choose has at least 3 samples for each condition.
 |[https://pubmed.ncbi.nlm.nih.gov/39413736/ Full Report]
 |
 |-
