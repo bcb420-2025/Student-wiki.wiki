@@ -147,7 +147,7 @@ Modeling lung adenocarcinoma metastases using patient-derived organoids
 Article title: Macrophages reprogramming driven by cancer-associated fibroblasts under FOLFIRINOX treatment correlates with shorter survival in pancreatic cancer.
 |
 |[https://pmc.ncbi.nlm.nih.gov/articles/PMC10759487/ Full Report]
-|
+| ✓ Looks good 
 |-}
 
 
