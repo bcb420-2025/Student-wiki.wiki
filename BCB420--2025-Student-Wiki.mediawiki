@@ -166,7 +166,7 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 | Koji Wong
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE114151 GSE114151]
 | Inhibition of PRMT5 moderately suppresses prostate cancer growth in vivo but enhances its response to immunotherapy
-| 
+| only 2 replicates associated with each condition
 | [https://pubmed.ncbi.nlm.nih.gov/39218291/ Full Report]
 |  
 |-
