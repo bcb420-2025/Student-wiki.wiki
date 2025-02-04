@@ -242,6 +242,7 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 | Transcriptomics of Chronic Active Antibody-Mediated Rejection of Human Kidney Allografts and Identification of Intragraft Overexpression of Natural Kill Cell Cytotoxicity Gene Set
 | 
 | [https://pubmed.ncbi.nlm.nih.gov/38040290/ Full report]
+|
 |-}
 
 
