@@ -108,6 +108,13 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |
 |-
+| Andrew Wong
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE252841 GSE252841]
+| Increased chromatin accessibility drives transition to androgen receptor splice variant dependence in castration-resistant prostate cancer [RNA-Seq]
+|[https://www.researchgate.net/publication/377377585_Increased_chromatin_accessibility_drives_transition_to_androgen_receptor_splice_variant_dependence_in_castration-resistant_prostate_cancer Full Report]
+|
+|
+|-
 | Annabella Bregazzi
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE176078 GSE176078]
 | Single-cell RNA-Seq on 26 primary tumours from three major clinical subtypes of breast cancer, including 11 ER+, 5 HER2+ and 10 TNBC, in addition to bulk RNA-Seq on a total of 24 of these matched samples.
