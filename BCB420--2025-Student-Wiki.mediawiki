@@ -206,7 +206,7 @@ RNAseq on PSEN1 mutants and their isogenic controls. Brain organoids were compar
 | Josephine Elder
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE271717 GSE271717]
 | Epstein-Barr virus induces host shutoff extensively via BGLF5-independent mechanisms [RNA-seq]
-|
+| multi conditions. no need to do all the comparisons.  Choose one comparison but make sure there are sufficient replicates for both conditions being compared. 
 | [https://pubmed.ncbi.nlm.nih.gov/39298313/ Full Report]
 | ✓ Looks good 
 |-
