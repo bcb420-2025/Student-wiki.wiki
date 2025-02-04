@@ -92,6 +92,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Soomi Choi
 | https://github.com/bcb420-2025/Soomi_Choi/wiki
 | https://github.com/bcb420-2025/Soomi_Choi
+|-
+| Hyunwoo Kwon
+| https://github.com/bcb420-2025/Hyunwoo_Kwon/wiki
+| https://github.com/bcb420-2025/Hyunwoo_Kwon
 |-}
 
 
