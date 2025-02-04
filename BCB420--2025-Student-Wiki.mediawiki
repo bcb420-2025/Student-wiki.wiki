@@ -175,7 +175,7 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 | Triple-Negative Breast Cancer Shapes the Systemic Immune Landscape and Alters Neutrophil Functionality [bulkRNA-seq]
 |
 | [https://pubmed.ncbi.nlm.nih.gov/39843922/ Full Report]
-|
+| ✓ Looks good 
 |-}
 
 
