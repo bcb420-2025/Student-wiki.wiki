@@ -225,10 +225,11 @@ RNAseq on PSEN1 mutants and their isogenic controls. Brain organoids were compar
 | 
 |-
 | Mary Lopez
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98793 GSE98793]
-| Gene expression analysis in whole blood samples obtained from donors diagnosed with MDD compared to healthy controls
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE145153 GSE145153]
+| Hemispheric asymmetry in the human brain and in Parkinson’s disease is linked to divergent epigenetic patterns in neurons [Bisulfite_Seq_discovery_cohort]
 |
-| [https://pubmed.ncbi.nlm.nih.gov/28688579/ Full report]
+| [https://pubmed.ncbi.nlm.nih.gov/32151270/ Full report]
+|
 |-
 | Katie Lee
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE262861 GSE262861]
