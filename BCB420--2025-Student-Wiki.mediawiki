@@ -231,7 +231,7 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 |
 |-
 | Katie Lee
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE168527 GSE168527 ]
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE189263 GSE189263 ]
 | Transcriptome Analysis of Peripheral Blood Mononuclear Cells in SARS-CoV-2 Naïve and Recovered Individuals Vaccinated With Inactivated Vaccine
 | 
 | [https://pmc.ncbi.nlm.nih.gov/articles/PMC8851474/ Full report]
