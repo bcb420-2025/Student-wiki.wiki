@@ -172,7 +172,7 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 | Elevated GRHL2 imparts plasticity in estrogen receptor positive breast cancer cells [RNA-seq]
 | 
 | [https://pubmed.ncbi.nlm.nih.gov/39199676/ Full Report]
-|  
+|  ✓ Looks good
 |-
 | Katarina Vucic
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264108 GSE264108]
@@ -227,7 +227,7 @@ RNAseq on PSEN1 mutants and their isogenic controls. Brain organoids were compar
 | Mary Lopez
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE145153 GSE145153]
 | Hemispheric asymmetry in the human brain and in Parkinson’s disease is linked to divergent epigenetic patterns in neurons [Bisulfite_Seq_discovery_cohort]
-| This looks like microarray data as opposed to RNASeq data.
+| This looks like methylation data as opposed to RNASeq data.
 | [https://pubmed.ncbi.nlm.nih.gov/32151270/ Full report]
 |
 |-
