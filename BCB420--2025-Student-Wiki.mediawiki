@@ -88,6 +88,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jahin Kabir
 | https://github.com/bcb420-2025/Jahin_Kabir/wiki
 | https://github.com/bcb420-2025/Jahin_Kabir
+|-
+| Soomi Choi
+| https://github.com/bcb420-2025/Soomi_Choi/wiki
+| https://github.com/bcb420-2025/Soomi_Choi
 |-}
 
 
