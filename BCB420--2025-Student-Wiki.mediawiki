@@ -159,16 +159,16 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 | Shivam Bhatt
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE205213 GSE205213]
 | RNA-sequencing of brain mural cells differentiated from human pluripotent stem cell-derived neural crest via Notch3 activation
-|
+| unclear whether there are 3 replicates of each condition.  There are 3 gfp-positive, for example, but each from a different cell line.  considering each its own condition might introduce a lot of variability. 
 |[https://pubmed.ncbi.nlm.nih.gov/38306433/ Full Report]
-|
+| ✓ Looks good 
 |-
 | Koji Wong
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE254323 GSE254323]
 | RNA-seq of colorectal cancer cell line HCT116 and DLD-1 cells treated with PRIMA-1met or oxaliplatin or combination therapy
-|
+| data provided is labelled as RAW not counts.  It says it is csv files but upon download I couldn't get the files to unzip to verify the content.  might be only RAW files supplies 
 | [https://pubmed.ncbi.nlm.nih.gov/39757707/ Full Report]
-|
+|  
 |-
 | Katarina Vucic
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264108 GSE264108]
