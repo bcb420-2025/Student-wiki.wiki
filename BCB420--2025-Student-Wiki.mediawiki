@@ -232,10 +232,10 @@ RNAseq on PSEN1 mutants and their isogenic controls. Brain organoids were compar
 |
 |-
 | Katie Lee
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE262861 GSE262861]
-| Endometrial gene expression differences in women with coronavirus disease 2019
-| no counts data associated with this record.
-| [https://pmc.ncbi.nlm.nih.gov/articles/PMC9624514/ Full report]
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276775 GSE276775]
+| Disruption of immune responses by type 1 diabetes exacerbates SARS-CoV-2 mediated lung injury
+| 
+| [https://pubmed.ncbi.nlm.nih.gov/39320093/ Full report]
 | 
 |-}
 
