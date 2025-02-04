@@ -232,10 +232,10 @@ RNAseq on PSEN1 mutants and their isogenic controls. Brain organoids were compar
 |
 |-
 | Katie Lee
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276775 GSE276775]
-| Disruption of immune responses by type 1 diabetes exacerbates SARS-CoV-2 mediated lung injury
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE260604 GSE260604]
+| Aging is associated with an insufficient early inflammatory response of lung endothelial cells in SARS-CoV-2 infection
 | 
-| [https://pubmed.ncbi.nlm.nih.gov/39320093/ Full report]
+| [https://pubmed.ncbi.nlm.nih.gov/38911865/ Full report]
 | 
 |-}
 
