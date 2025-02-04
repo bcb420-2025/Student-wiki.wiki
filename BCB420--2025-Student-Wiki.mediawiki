@@ -197,9 +197,11 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 |-
 | Tony Xie
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE266358 GSE266358]
-| Transcriptomic study of human brain organoids in Alzheimer's Disease
+| Transcriptomic study of human brain organoids in Alzheimer's Disease. 
+RNAseq on PSEN1 mutants and their isogenic controls. Brain organoids were compared with their corresponding iPSC cultures. Total of 32 samples (with other conditions), 4 replicates each. I plan to just focus on brain organoid PSEN1 mutants vs isogenic controls.
 | 
 | [https://pubmed.ncbi.nlm.nih.gov/39468028/ Full Report]
+|
 |-}
 
 
