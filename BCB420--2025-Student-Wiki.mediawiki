@@ -169,6 +169,13 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 |
 | [https://pubmed.ncbi.nlm.nih.gov/39757707/ Full Report]
 |
+|-
+| Katarina Vucic
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264108 GSE264108]
+| Triple-Negative Breast Cancer Shapes the Systemic Immune Landscape and Alters Neutrophil Functionality [bulkRNA-seq]
+|
+| [https://pubmed.ncbi.nlm.nih.gov/39843922/ Full Report]
+|
 |-}
 
 
