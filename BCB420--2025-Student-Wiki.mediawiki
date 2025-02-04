@@ -164,10 +164,10 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 | ✓ Looks good 
 |-
 | Koji Wong
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE254323 GSE254323]
-| RNA-seq of colorectal cancer cell line HCT116 and DLD-1 cells treated with PRIMA-1met or oxaliplatin or combination therapy
-| data provided is labelled as RAW not counts.  It says it is csv files but upon download I couldn't get the files to unzip to verify the content.  might be only RAW files supplies 
-| [https://pubmed.ncbi.nlm.nih.gov/39757707/ Full Report]
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE114151 GSE114151]
+| Inhibition of PRMT5 moderately suppresses prostate cancer growth in vivo but enhances its response to immunotherapy
+| 
+| [https://pubmed.ncbi.nlm.nih.gov/39218291/ Full Report]
 |  
 |-
 | Katarina Vucic
