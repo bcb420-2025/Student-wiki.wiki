@@ -183,6 +183,13 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 | single cell and spatial transctiptomics data - not RNASeq bulk expression.
 | [https://link.springer.com/article/10.1007/s00401-024-02768-0#Sec2 Full Report]
 | 
+|-
+| Jade Juba
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166530 GSE166530]
+| Deciphering the host transcriptional response to SARS-CoV-2 infection
+|
+| [https://pmc.ncbi.nlm.nih.gov/articles/PMC8453261/ Full Report]
+| 
 |-}
 
 
