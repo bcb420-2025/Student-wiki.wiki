@@ -231,10 +231,10 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 |
 |-
 | Katie Lee
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE260604 GSE260604]
-| Aging is associated with an insufficient early inflammatory response of lung endothelial cells in SARS-CoV-2 infection
+| https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE194378 GSE194378]
+| Influenza vaccination reveals sex dimorphic imprints of prior mild COVID-19
 | 
-| [https://pubmed.ncbi.nlm.nih.gov/38911865/ Full report]
+| [https://pmc.ncbi.nlm.nih.gov/articles/PMC10481789/ Full report]
 | 
 |-
 | Jahin Kabir
