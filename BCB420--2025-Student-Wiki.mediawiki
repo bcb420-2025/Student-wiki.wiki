@@ -194,6 +194,12 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 |
 | [https://pmc.ncbi.nlm.nih.gov/articles/PMC8453261/ Full Report]
 | 
+|-
+| Tony Xie
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE266358 GSE266358]
+| Transcriptomic study of human brain organoids in Alzheimer's Disease
+| 
+| [https://pubmed.ncbi.nlm.nih.gov/39468028/ Full Report]
 |-}
 
 
