@@ -225,10 +225,10 @@ RNAseq on PSEN1 mutants and their isogenic controls. Brain organoids were compar
 |  ✓ Looks good
 |-
 | Mary Lopez
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE145153 GSE145153]
-| Hemispheric asymmetry in the human brain and in Parkinson’s disease is linked to divergent epigenetic patterns in neurons [Bisulfite_Seq_discovery_cohort]
-| This looks like methylation data as opposed to RNASeq data.
-| [https://pubmed.ncbi.nlm.nih.gov/32151270/ Full report]
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178687 GSE178687]
+| RNAseq analysis of DPSC-derived neurons from Neurotypical control subjects and PWS subjects
+| 
+| [https://pubmed.ncbi.nlm.nih.gov/34776864/ Full report]
 |
 |-
 | Katie Lee
