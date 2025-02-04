@@ -250,7 +250,7 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 |-
 | Hyunwoo Kwon
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE273848 GSE273848]
-| 
+| Definition of a multi-omics signature for Esophageal Adenocarcinoma prognosis prediction [totalRNA-seq]
 | 
 | [https://pubmed.ncbi.nlm.nih.gov/39123475// Full report]
 |-}
