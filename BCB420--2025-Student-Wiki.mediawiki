@@ -222,19 +222,19 @@ RNAseq on PSEN1 mutants and their isogenic controls. Brain organoids were compar
 | SF3B1 promotes glycolysis and tumor malignancy through splicing-independent activation of HIF1α [RNA-Seq] (Note: RNA-seq dataset of Panc1 cells treated with control siRNA or siRNA targeting SF3B1, 3 samples each)
 | 
 | [https://pubmed.ncbi.nlm.nih.gov/36001976/ Full Report]
-| 
+|  ✓ Looks good
 |-
 | Mary Lopez
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE145153 GSE145153]
 | Hemispheric asymmetry in the human brain and in Parkinson’s disease is linked to divergent epigenetic patterns in neurons [Bisulfite_Seq_discovery_cohort]
-|
+| This looks like microarray data as opposed to RNASeq data.
 | [https://pubmed.ncbi.nlm.nih.gov/32151270/ Full report]
 |
 |-
 | Katie Lee
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE262861 GSE262861]
 | Endometrial gene expression differences in women with coronavirus disease 2019
-| 
+| no counts data associated with this record.
 | [https://pmc.ncbi.nlm.nih.gov/articles/PMC9624514/ Full report]
 | 
 |-}
