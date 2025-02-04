@@ -236,6 +236,12 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 | 
 | [https://pubmed.ncbi.nlm.nih.gov/38911865/ Full report]
 | 
+|-
+| Jahin Kabir
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE232825 GSE232825]
+| Transcriptomics of Chronic Active Antibody-Mediated Rejection of Human Kidney Allografts and Identification of Intragraft Overexpression of Natural Kill Cell Cytotoxicity Gene Set
+| 
+| [https://pubmed.ncbi.nlm.nih.gov/38040290/ Full report]
 |-}
 
 
