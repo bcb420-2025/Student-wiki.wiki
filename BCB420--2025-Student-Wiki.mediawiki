@@ -209,6 +209,13 @@ RNAseq on PSEN1 mutants and their isogenic controls. Brain organoids were compar
 |
 | [https://pubmed.ncbi.nlm.nih.gov/39298313/ Full Report]
 |
+|-
+| Soomi Choi
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE263125 GSE263125]
+| Macrophage-induced enteric neurodegeneration leads to motility impairment during gut inflammation
+|
+| [https://pubmed.ncbi.nlm.nih.gov/39762650/ Full Report]
+|
 |-}
 
 
