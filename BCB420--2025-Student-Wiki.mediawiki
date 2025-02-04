@@ -180,7 +180,7 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 | Clare Gillis
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE233208 GSE233208]
 | RNA-seq of L3 and L5 pyramidal neurons from the BA9 region of the prefrontal cortex of individuals with Down Syndrome and pathological hallmarks of Alzheimer's disease compared to control brains. 12 Down Syndrome samples and 17 control samples collected. 2 technical replicates for each condition.
-|
+| single cell and spatial transctiptomics data - not RNASeq bulk expression.
 | [https://link.springer.com/article/10.1007/s00401-024-02768-0#Sec2 Full Report]
 | 
 |-}
