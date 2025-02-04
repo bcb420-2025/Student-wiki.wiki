@@ -247,6 +247,12 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 | 
 | [https://pubmed.ncbi.nlm.nih.gov/38040290/ Full report]
 |
+|-
+| Hyunwoo Kwon
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE273848 GSE273848]
+| 
+| 
+| [https://pubmed.ncbi.nlm.nih.gov/39123475// Full report]
 |-}
 
 
