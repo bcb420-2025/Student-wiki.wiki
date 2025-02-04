@@ -216,6 +216,13 @@ RNAseq on PSEN1 mutants and their isogenic controls. Brain organoids were compar
 | dataset has both human and mouse samples.  make sure to use the human samples.
 | [https://pubmed.ncbi.nlm.nih.gov/39762650/ Full Report]
 | ✓ Looks good 
+|-
+| Izumi Ando
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE201427 GSE201427]
+| SF3B1 promotes glycolysis and tumor malignancy through splicing-independent activation of HIF1α [RNA-Seq] (Note: RNA-seq dataset of Panc1 cells treated with control siRNA or siRNA targeting SF3B1, 3 samples each)
+| 
+| [https://pubmed.ncbi.nlm.nih.gov/36001976/ Full Report]
+| 
 |-}
 
 
