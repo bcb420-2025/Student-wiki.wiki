@@ -193,13 +193,13 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 | Deciphering the host transcriptional response to SARS-CoV-2 infection
 |
 | [https://pmc.ncbi.nlm.nih.gov/articles/PMC8453261/ Full Report]
-| 
+| ✓ Looks good 
 |-
 | Tony Xie
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE266358 GSE266358]
 | Transcriptomic study of human brain organoids in Alzheimer's Disease. 
 RNAseq on PSEN1 mutants and their isogenic controls. Brain organoids were compared with their corresponding iPSC cultures. Total of 32 samples (with other conditions), 4 replicates each. I plan to just focus on brain organoid PSEN1 mutants vs isogenic controls.
-| 
+| don't see any counts data.  it looks like only RAW data associated with this dataset.
 | [https://pubmed.ncbi.nlm.nih.gov/39468028/ Full Report]
 |
 |-
@@ -208,14 +208,14 @@ RNAseq on PSEN1 mutants and their isogenic controls. Brain organoids were compar
 | Epstein-Barr virus induces host shutoff extensively via BGLF5-independent mechanisms [RNA-seq]
 |
 | [https://pubmed.ncbi.nlm.nih.gov/39298313/ Full Report]
-|
+| ✓ Looks good 
 |-
 | Soomi Choi
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE263125 GSE263125]
 | Macrophage-induced enteric neurodegeneration leads to motility impairment during gut inflammation
-|
+| dataset has both human and mouse samples.  make sure to use the human samples.
 | [https://pubmed.ncbi.nlm.nih.gov/39762650/ Full Report]
-|
+| ✓ Looks good 
 |-}
 
 
