@@ -168,10 +168,10 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 | ✓ Looks good 
 |-
 | Koji Wong
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE114151 GSE114151]
-| Inhibition of PRMT5 moderately suppresses prostate cancer growth in vivo but enhances its response to immunotherapy
-| only 2 replicates associated with each condition
-| [https://pubmed.ncbi.nlm.nih.gov/39218291/ Full Report]
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE272061 GSE272061]
+| Elevated GRHL2 imparts plasticity in estrogen receptor positive breast cancer cells [RNA-seq]
+| 
+| [https://pubmed.ncbi.nlm.nih.gov/39199676/ Full Report]
 |  
 |-
 | Katarina Vucic
