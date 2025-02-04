@@ -228,6 +228,7 @@ RNAseq on PSEN1 mutants and their isogenic controls. Brain organoids were compar
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98793 GSE98793]
 | Gene expression analysis in whole blood samples obtained from donors diagnosed with MDD compared to healthy controls
 |
+| [https://pubmed.ncbi.nlm.nih.gov/28688579/ Full report]
 |-}
 
 
