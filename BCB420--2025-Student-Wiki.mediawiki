@@ -204,7 +204,7 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 | The transcriptomic landscape of glutamatergic cortical neurons carrying Alzheimer’s disease PSEN1 mutations reveals alterations in structural components, signalling, and ncRNA regulation
 | 
 | [https://pubmed.ncbi.nlm.nih.gov/36572121/ Full Report]
-|
+| ✓ Looks good
 |-
 | Josephine Elder
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE271717 GSE271717]
@@ -232,28 +232,28 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 | RNAseq analysis of DPSC-derived neurons from Neurotypical control subjects and PWS subjects
 | 
 | [https://pubmed.ncbi.nlm.nih.gov/34776864/ Full report]
-|
+|  ✓ Looks good
 |-
 | Katie Lee
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE189263 GSE189263 ]
 | Transcriptome Analysis of Peripheral Blood Mononuclear Cells in SARS-CoV-2 Naïve and Recovered Individuals Vaccinated With Inactivated Vaccine
 | 
 | [https://pmc.ncbi.nlm.nih.gov/articles/PMC8851474/ Full report]
-| 
+|  ✓ Looks good
 |-
 | Jahin Kabir
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE232825 GSE232825]
 | Transcriptomics of Chronic Active Antibody-Mediated Rejection of Human Kidney Allografts and Identification of Intragraft Overexpression of Natural Kill Cell Cytotoxicity Gene Set
 | 
 | [https://pubmed.ncbi.nlm.nih.gov/38040290/ Full report]
-|
+|  ✓ Looks good
 |-
 | Hyunwoo Kwon
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE273848 GSE273848]
 | Definition of a multi-omics signature for Esophageal Adenocarcinoma prognosis prediction [totalRNA-seq]
 | 
 | [https://pubmed.ncbi.nlm.nih.gov/39123475// Full report]
-|
+| ✓ Looks good
 |-}
 
 
