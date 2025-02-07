@@ -121,7 +121,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Small bowel RNA-seq data from patients with Crohn's disease and patients with colon cancer (non-CD controls)
 |   
 | [https://pubmed.ncbi.nlm.nih.gov/39604213/ Full Report]
-| ✓ Looks good
+|
 |-
 | Annabella Bregazzi
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE176078 GSE176078]
