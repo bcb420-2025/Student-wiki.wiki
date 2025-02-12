@@ -256,7 +256,15 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 | 
 | [https://pubmed.ncbi.nlm.nih.gov/39123475// Full report]
 | ✓ Looks good
-|-}
+|-
+| Yue Chen
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE173955 GSE173955]
+| Integrative analysis of altered genes expressed in human Alzheimer’s disease brain (RNA-Seq)
+| 
+| [https://pmc.ncbi.nlm.nih.gov/articles/PMC8714343/ Full report]
+| 
+|-
+}
 
 
 == Homework Assignment - Due Feb 25, 2025 ==
