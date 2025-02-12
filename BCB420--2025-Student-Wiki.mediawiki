@@ -146,6 +146,7 @@ Article title: Changes in the Transcriptome and Long Non-Coding RNAs but Not the
 | I'm not sure if we can do cell lines or is human samples preferred?  - As long as the cell lines are human it is fine.  This dataset looks good.
 | [https://pmc.ncbi.nlm.nih.gov/articles/PMC11353914/ Full Report]
 | ✓ Looks good 
+| [https://github.com/bcb420-2025/Chloe_Calica/blob/main/A1_ChloeCalica.html A1]
 |-
 |Keren Zhang
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276387 GSE276387]
