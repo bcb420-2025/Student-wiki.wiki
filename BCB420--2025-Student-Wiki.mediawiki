@@ -202,10 +202,10 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 | ✓ Looks good 
 |-
 | Tony Xie
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211993 GSE211993]
-| The transcriptomic landscape of glutamatergic cortical neurons carrying Alzheimer’s disease PSEN1 mutations reveals alterations in structural components, signalling, and ncRNA regulation
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE266358 GSE266358]
+| Transcriptomic study of human brain organoids in Alzheimer's Disease
 | 
-| [https://pubmed.ncbi.nlm.nih.gov/36572121/ Full Report]
+| [https://pubmed.ncbi.nlm.nih.gov/39468028/ Full Report]
 | ✓ Looks good
 |-
 | Josephine Elder
