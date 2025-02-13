@@ -217,6 +217,7 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 | multi conditions. no need to do all the comparisons.  Choose one comparison but make sure there are sufficient replicates for both conditions being compared. 
 | [https://pubmed.ncbi.nlm.nih.gov/39298313/ Full Report]
 | ✓ Looks good 
+| [https://github.com/bcb420-2025/Josephine_Elder/blob/main/A1_JosephineElder.html A1]
 |-
 | Soomi Choi
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE263125 GSE263125]
