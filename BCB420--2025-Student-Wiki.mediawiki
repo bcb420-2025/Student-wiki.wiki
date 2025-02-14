@@ -225,6 +225,7 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 | dataset has both human and mouse samples.  make sure to use the human samples.
 | [https://pubmed.ncbi.nlm.nih.gov/39762650/ Full Report]
 | ✓ Looks good 
+| [https://github.com/bcb420-2025/Soomi_Choi/blob/main/A1/A1_SoomiChoi.html A1]
 |-
 | Izumi Ando
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE201427 GSE201427]
