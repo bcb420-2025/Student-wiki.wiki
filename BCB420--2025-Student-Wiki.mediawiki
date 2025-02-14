@@ -130,6 +130,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Thank you for the comment. I didn't realize they publicly sourced data for their gene expression analysis. This appears to be the study they sourced from now--raw counts are present and 26 tumours from 3 different subtypes of breast cancers. 
 | [https://pmc.ncbi.nlm.nih.gov/articles/PMC9044823/ Full Report]
 | ✓ Looks good.
+| [https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/A1_ANNABELLA_BREGAZZI.nb.html A1]
 |-
 | Wei Jin Luo
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE195585 GSE195585]
