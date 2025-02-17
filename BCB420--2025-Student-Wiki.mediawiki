@@ -123,6 +123,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |   
 | [https://pubmed.ncbi.nlm.nih.gov/39604213/ Full Report]
 | ✓ Looks good
+| [https://github.com/bcb420-2025/Andrew_Wong/blob/main/Assignment-1/assignment-1.html A1]
 |-
 | Annabella Bregazzi
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE176078 GSE176078]
