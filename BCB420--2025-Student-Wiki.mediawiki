@@ -287,7 +287,7 @@ See quercus for details.
 | [https://github.com/bcb420-2021/ExampleStudent/wiki/Gene-Ontology---example-annotation-resource Gene Ontology(GO) ]
 | Example Student
 |-
-| [Human Protein Atlas](https://github.com/bcb420-2025/Izumi_Ando/wiki/Entry-10:-The-Human-Protein-Atlas-(Annotation-Source-Assignment))
+| [https://github.com/bcb420-2025/Izumi_Ando/wiki/Entry-10:-The-Human-Protein-Atlas-(Annotation-Source-Assignment) Human Protein Atlas]
 | Izumi Ando
 |-}
 
