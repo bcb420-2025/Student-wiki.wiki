@@ -235,6 +235,7 @@ Article title: Macrophages reprogramming driven by cancer-associated fibroblasts
 | 
 | [https://pubmed.ncbi.nlm.nih.gov/36001976/ Full Report]
 |  ✓ Looks good
+| [https://github.com/bcb420-2025/Izumi_Ando/blob/main/A1_Izumi_Ando/Izumi_Ando.html A1]
 |-
 | Mary Lopez
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178687 GSE178687]
