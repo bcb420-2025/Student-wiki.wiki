@@ -291,9 +291,11 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2025/Izumi_Ando/wiki/Entry-10:-The-Human-Protein-Atlas-(Annotation-Source-Assignment) Human Protein Atlas]
 | Izumi Ando
-| - 
+|- 
 | [https://www.ebi.ac.uk/interpro/] InterPro
 | Katarina Vucic
-| -
+|-
+| [https://github.com/bcb420-2025/Annabella_Bregazzi/wiki/gnomAD gnomAD]
+| Annabella Bregazzi
 |-}
 
