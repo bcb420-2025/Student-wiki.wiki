@@ -300,5 +300,8 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2025/WeiJin_Luo/wiki/ClinVar:-Annotation-sources-Homework-Assignment ClinVar]
 | Wei Jin Luo
+|-
+| [https://github.com/bcb420-2025/Yuxi_Zhu GENCODE]
+| Yuxi Zhu
 |-}
 
