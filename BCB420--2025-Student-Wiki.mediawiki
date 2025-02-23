@@ -304,7 +304,7 @@ See quercus for details.
 | [https://github.com/bcb420-2025/Yuxi_Zhu GENCODE]
 | Yuxi Zhu
 |-
-|[https://github.com/bcb420-2025/Keren_Zhang/wiki/Journal-3:-Annotation-Sources The Cancer Genome Atlas (TCGA)]
+|[https://github.com/bcb420-2025/Keren_Zhang/wiki/Journal-3:-Annotation-Sources TCGA's Pan-Cancer Atlas]
 |Keren Zhang
 |-}
 
