@@ -292,7 +292,7 @@ See quercus for details.
 | [https://github.com/bcb420-2025/Izumi_Ando/wiki/Entry-10:-The-Human-Protein-Atlas-(Annotation-Source-Assignment) Human Protein Atlas]
 | Izumi Ando
 |- 
-| [https://www.ebi.ac.uk/interpro/] InterPro
+| [https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-6%E2%80%90InterPro%E2%80%90Annotation%E2%80%90Sources%E2%80%90Report InterPro]
 | Katarina Vucic
 |-
 | [https://github.com/bcb420-2025/Annabella_Bregazzi/wiki/Annotation-Resource gnomAD]
