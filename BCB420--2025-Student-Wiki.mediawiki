@@ -306,5 +306,8 @@ See quercus for details.
 |-
 |[https://github.com/bcb420-2025/Keren_Zhang/wiki/Journal-3:-Annotation-Sources TCGA's Pan-Cancer Atlas]
 |Keren Zhang
+|-
+| [https://github.com/bcb420-2025/Jade_Juba/wiki/(02.24)-RefSeq,-a-gene-annotation-resource RefSeq]
+| Jade Juba
 |-}
 
