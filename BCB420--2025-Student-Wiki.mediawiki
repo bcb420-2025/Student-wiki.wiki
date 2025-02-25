@@ -310,7 +310,7 @@ See quercus for details.
 | [https://github.com/bcb420-2025/Jade_Juba/wiki/(02.24)-RefSeq,-a-gene-annotation-resource RefSeq]
 | Jade Juba
 |-
-| KEGG
+| [https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-7.1:-KEGG-(Annotation-Sources-Assignment) KEGG]
 | Chloe Calica
 |-}
 
