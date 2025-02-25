@@ -313,5 +313,8 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2025/Chloe_Calica/wiki/Entry-7.1:-CCDS-(Annotation-Sources-Assignment) CCDS]
 | Chloe Calica
+|-
+| [https://github.com/bcb420-2025/Tony_Xie/wiki/Entry-7:-Annotation-Source-%E2%80%90%E2%80%90-MSigDB MSigDB]
+| Tony Xie
 |-}
 
