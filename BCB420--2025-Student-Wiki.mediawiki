@@ -319,5 +319,8 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2025/Shivam_Bhatt/wiki/Homework-assignment-%E2%80%90-Annotation-sources-(TISSUES) TISSUES]
 | Shivam Bhatt
+|-
+| [https://github.com/bcb420-2025/Clare_Gillis/wiki/Annotation-Resource:-Human-Phenotype-Ontology Human Phenotype Ontology (HPO)]
+| Clare Gillis
 |-}
 
