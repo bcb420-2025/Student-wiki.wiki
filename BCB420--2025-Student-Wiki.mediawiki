@@ -322,5 +322,8 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2025/Clare_Gillis/wiki/Annotation-Resource:-Human-Phenotype-Ontology Human Phenotype Ontology (HPO)]
 | Clare Gillis
+|-
+| [https://github.com/bcb420-2025/Soomi_Choi/wiki/Entry-4.-Annotation-Sources ImmPort]
+| Soomi Choi
 |-}
 
