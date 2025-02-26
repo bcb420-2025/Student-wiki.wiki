@@ -325,5 +325,9 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2025/Soomi_Choi/wiki/Entry-4.-Annotation-Sources ImmPort]
 | Soomi Choi
-|-}
+|-
+| [https://github.com/bcb420-2025/Yue_Chen/wiki/Entry-8:-Annotation-sources:-Ensembl]
+| Yue Chen
+|-
+}
 
