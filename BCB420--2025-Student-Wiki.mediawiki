@@ -329,7 +329,7 @@ See quercus for details.
 | [https://github.com/bcb420-2025/Yue_Chen/wiki/Entry-8:-Annotation-sources:-Ensembl Ensembl]
 | Yue Chen
 |-
-| [https://github.com/bcb420-2025/Koji_Wong/wiki/Annotation-Sources-HW-assignment:-UniProt]
+| [https://github.com/bcb420-2025/Koji_Wong/wiki/Annotation-Sources-HW-assignment:-UniProt UniProtKB]
 | Koji Wong
 |-
 }
