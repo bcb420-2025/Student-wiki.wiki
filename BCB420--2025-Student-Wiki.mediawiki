@@ -332,5 +332,8 @@ See quercus for details.
 | [https://github.com/bcb420-2025/Koji_Wong/wiki/Annotation-Sources-HW-assignment:-UniProt UniProtKB]
 | Koji Wong
 |-
+| [https://github.com/bcb420-2025/Andrew_Wong/wiki/Entry-7:-Homework-assignment-(Journal-entry)-%E2%80%90-Annotation-sources KEGG: Kyoto Encyclopedia of Genes and Genomes]
+| Andrew Wong
+|-
 }
 
