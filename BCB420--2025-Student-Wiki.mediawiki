@@ -335,5 +335,7 @@ See quercus for details.
 | [https://github.com/bcb420-2025/Andrew_Wong/wiki/Entry-7:-Homework-assignment-(Journal-entry)-%E2%80%90-Annotation-sources KEGG: Kyoto Encyclopedia of Genes and Genomes]
 | Andrew Wong
 |-
+| [https://github.com/bcb420-2025/Jahin_Kabir/wiki/Week-9:-Journal-Entry:-Annotation-Source WikiPathways]
+| Jahin Kabir
 }
 
